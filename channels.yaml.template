@@ -1,0 +1,10 @@
+# チャンネルIDをコピー
+COMMAND_CHANNELS:
+  Guild1: 
+  Guild2: 
+
+
+# チャンネルを作成してほしい場所のdiscordのカテゴリIDをコピー
+CATEGORY_CHANNELS:
+  Guild1: 
+  Guild2: 
